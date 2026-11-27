@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit
+.streamlit/
+
+# Environment Variables & Secrets (NEVER COMMIT SENSITIVE KEYS)
+.env
+*.env.local
+
+# Local Translation Data
+data/history.json
+data/*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
